@@ -1,6 +1,6 @@
 # Nifty 50 Volatility Forecasting Benchmark (2010–2026)
 
-Reproducible empirical pipeline benchmarking classical econometric models (EWMA, GARCH, EGARCH-t, GJR-GARCH-t), realized volatility regressions (HAR, HAR-X), and QLIKE-trained machine learning / deep learning models (XGBoost, PyTorch LSTM, and Hybrid EGARCH-ML/DL) on daily Nifty 50 Garman–Klass volatility across 1-, 5-, and 22-day horizons.
+Reproducible empirical pipeline benchmarking classical econometric models (EWMA, GARCH, EGARCH-t, GJR-GARCH-t), realized volatility regressions (HAR, HAR-X), and QLIKE-trained machine learning / deep learning models (XGBoost, PyTorch LSTM, and Hybrid EGARCH-ML/DL) on daily Nifty 50 Garman–Klass volatility across 1-, 5-, and 22-day horizons. 
 
 ## Repository Structure
 
