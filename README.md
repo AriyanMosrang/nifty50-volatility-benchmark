@@ -38,7 +38,7 @@ To respect Yahoo Finance and National Stock Exchange of India (NSE) data-redistr
 
 1. **Simple, Loss-Matched Models Are Hard to Beat:** Once HAR-X is estimated under exact QLIKE loss rather than OLS, no machine learning or deep learning model significantly outperforms HAR-X at any horizon ($h \in \{1, 5, 22\}$), and HAR-X ranks first outright at $h = 5$ ($\text{QLIKE} = 0.1404$, $\text{MCS } p = 1.0000$).
 2. **India VIX Drives Significant Gains in Linear HAR-X:** Augmenting HAR with forward-looking India VIX yields statistically significant QLIKE reductions across all horizons ($p \le 0.025$ under a unified 17-test Holm family per horizon).
-3. **No Significant Edge from Hybrid EGARCH Layering:** Adding an EGARCH(1,1)-$t$ feature yields no statistically significant improvement over standalone VIX-informed models once intraday volatility history is included ($p > 0.05$ after Holm correction across all horizons). At $h = 22$, EGARCH anchoring curbs upward variance bias in standalone LSTM (reducing mean forecast-to-realized variance ratio from $1.402$ to $1.086$) without outperforming HAR-X or XGBoost.
+3. **No Significant Edge from Hybrid EGARCH Layering:** Adding an EGARCH(1,1)- $t$ feature yields no statistically significant improvement over standalone VIX-informed models once intraday volatility history is included ($p > 0.05$ after Holm correction across all horizons). At $h = 22$, EGARCH anchoring curbs upward variance bias in standalone LSTM (reducing mean forecast-to-realized variance ratio from $1.402$ to $1.086$) without outperforming HAR-X or XGBoost.
 
 ---
 
