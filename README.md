@@ -2,7 +2,7 @@
 
 Reproducible empirical pipeline benchmarking classical econometric models (EWMA, GARCH(1,1)-N, EGARCH(1,1)-$t$, GJR-GARCH(1,1)-$t$), QLIKE-estimated realized volatility regressions (HAR, HAR-X), and five-seed machine learning / deep learning ensembles (XGBoost, PyTorch LSTM, and Hybrid EGARCH–ML/DL) on daily Nifty 50 Garman–Klass volatility across 1-, 5-, and 22-day horizons.
 
-**Working Paper (SSRN):** [Are Hybrid Econometric–Deep Learning Models Necessary When Forecasts Are Loss-Matched? Evidence from the Nifty 50](https://github.com/AriyanMosrang/nifty50-volatility-benchmark) *(replace with your live SSRN abstract URL once approved)*
+**Working Paper (SSRN):** [Are Hybrid Econometric–Deep Learning Models Necessary When Forecasts Are Loss-Matched? Evidence from the Nifty 50](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7779840)
 
 ## Repository Structure
 
